@@ -23,7 +23,7 @@ const { razonSocial, cif, registroMercantil: rm, autorizacion, email, nombre } =
 const correo: Trozo = { texto: email, href: `mailto:${email}` }
 const parrafo = (...trozos: Trozo[]): Bloque => ({ tipo: 'parrafo', trozos })
 // Fecha de la última revisión de estos textos. Cambiarla cuando se cambien.
-const ACTUALIZADO = '13 de noviembre de 2026'
+const ACTUALIZADO = '27 de noviembre de 2026'
 
 export const avisoLegal: TextoLegal = {
   actualizado: ACTUALIZADO,
@@ -165,7 +165,7 @@ export const privacidad: TextoLegal = {
       titulo: 'Cuánto tiempo los guardamos',
       bloques: [
         parrafo(
-          'El tiempo necesario para atender vuestra solicitud. Después los borramos, salvo que os matriculéis en la escuela: entonces pasan a formar parte de la relación con vuestra familia, y os informamos aparte.',
+          `El tiempo necesario para atender vuestra solicitud. Después los borramos, salvo que os matriculéis en la escuela: entonces pasan a formar parte de la relación con vuestra familia, y os informamos aparte. Además, las solicitudes que llegan por el formulario se borran solas de Netlify a los ${site.mesesGuardarSolicitudes} meses.`,
         ),
       ],
     },

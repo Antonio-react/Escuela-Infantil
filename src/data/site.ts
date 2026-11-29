@@ -56,4 +56,8 @@ export const site = {
     // aparte").
   },
   curso: { inicio: 'septiembre', fin: 'junio', julioOpcional: true },
+  // Meses que se guardan en Netlify las solicitudes de visita (llevan datos de menores). Pasado ese plazo las borra
+  // sola la tarea diaria netlify/functions/borrar-solicitudes.mts, y lo dice la política de privacidad (legal.ts).
+  // Mismo plazo que la carpintería (2026-11-27).
+  mesesGuardarSolicitudes: 6,
 } as const
